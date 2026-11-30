@@ -191,5 +191,13 @@
     "passwordHash": "$2a$10$tmMosMOQOFX/BM/N.cxifucTG6kqLRxNJGfmf9.3lTPMCaE.LDGea",
     "balance": 16142784,
     "role": "user"
+  },
+  {
+    "id": "27",
+    "name": "JUAN JOSE VARELA",
+    "email": "gatotorre@bancolombia.com",
+    "passwordHash": "$2a$10$hHKxrSNR71sELpSL3IjrweNbs4e9PJ8QsM3HYjX0esQISH2QutrvW",
+    "balance": 7257928,
+    "role": "user"
   }
 ]
