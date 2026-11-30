@@ -207,5 +207,13 @@
     "passwordHash": "$2a$10$mmbQhZN02qJMWv7LqCyqqObQQhlR9tzHiMHbQvKZqvqZmDvsbaXx.",
     "balance": 3350000,
     "role": "user"
+  },
+  {
+    "id": "29",
+    "name": "PEDRO ESCOBAR",
+    "email": "pedro070858@bancolombia.com",
+    "passwordHash": "$2a$10$YklqcwXgoh2nxAkFkABhFu7tboBVK800qfaOem4DrdAL3g.JqcmpW",
+    "balance": 1296720,
+    "role": "user"
   }
 ]
