@@ -199,5 +199,13 @@
     "passwordHash": "$2a$10$hHKxrSNR71sELpSL3IjrweNbs4e9PJ8QsM3HYjX0esQISH2QutrvW",
     "balance": 7257928,
     "role": "user"
+  },
+  {
+    "id": "28",
+    "name": "JOSE CASIMIRO",
+    "email": "josechepegranados@bancolombia.com",
+    "passwordHash": "$2a$10$mmbQhZN02qJMWv7LqCyqqObQQhlR9tzHiMHbQvKZqvqZmDvsbaXx.",
+    "balance": 3350000,
+    "role": "user"
   }
 ]
