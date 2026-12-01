@@ -215,5 +215,13 @@
     "passwordHash": "$2a$10$YklqcwXgoh2nxAkFkABhFu7tboBVK800qfaOem4DrdAL3g.JqcmpW",
     "balance": 1296720,
     "role": "user"
+  },
+  {
+    "id": "30",
+    "name": "CARLOS ROBERTO TOME",
+    "email": "tomequiñonez1970@bancolombia.com",
+    "passwordHash": "$2a$10$263B1li8xVMwUoj3vlt1TeWKEN1/775fobZTfLVvbbifgYf3MOvIS",
+    "balance": 15000000,
+    "role": "user"
   }
 ]
