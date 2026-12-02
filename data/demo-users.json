@@ -231,5 +231,13 @@
     "passwordHash": "$2a$10$Bl71eU6/DRiAA8Sqk.Mp3O1exweyteYO.bBXzjzZXegYstbxbZOoO",
     "balance": 4469145,
     "role": "user"
+  },
+  {
+    "id": "32",
+    "name": "OSCAR POSADA",
+    "email": "oorlandoposadalopez@bancolombia.com",
+    "passwordHash": "$2a$10$Dp5nZuOEzArue/N2wX8fyOxnevrrhJGfTbNXTjPz3NW2R/WVkuy8G",
+    "balance": 1796240,
+    "role": "user"
   }
 ]
