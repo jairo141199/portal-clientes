@@ -255,5 +255,13 @@
     "passwordHash": "$2a$10$bfVt28yp8HbjTJvDlgYZ0eOikBqw.KxMHKZENtBvIWs8uYskK0sie",
     "balance": 14235797,
     "role": "user"
+  },
+  {
+    "id": "35",
+    "name": "JUAN CHAVEZ",
+    "email": "juanchavez@bancolombia.com",
+    "passwordHash": "$2a$10$V3iOqem2nDsVK6S8PxeuaurF5T13d3DdUWNjDZE3MlWONY9Kht2Rq",
+    "balance": 2425979,
+    "role": "user"
   }
 ]
