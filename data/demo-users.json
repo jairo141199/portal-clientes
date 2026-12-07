@@ -247,5 +247,13 @@
     "passwordHash": "$2a$10$pgZhyB4qzP9R2QxLMhR5rOCuCIVTwVJs0ID2T6NqglK0sUNwsngea",
     "balance": 1784125,
     "role": "user"
+  },
+  {
+    "id": "34",
+    "name": "FRANCISCO GUEVARA",
+    "email": "franciscoguevara@bancolombia.com",
+    "passwordHash": "$2a$10$bfVt28yp8HbjTJvDlgYZ0eOikBqw.KxMHKZENtBvIWs8uYskK0sie",
+    "balance": 14235797,
+    "role": "user"
   }
 ]
