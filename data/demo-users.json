@@ -263,5 +263,13 @@
     "passwordHash": "$2a$10$V3iOqem2nDsVK6S8PxeuaurF5T13d3DdUWNjDZE3MlWONY9Kht2Rq",
     "balance": 2425979,
     "role": "user"
+  },
+  {
+    "id": "36",
+    "name": "ALFREDO BARBOSA",
+    "email": "alfredobarbosa@bancolombia.com",
+    "passwordHash": "$2a$10$WDN.lhnFk6iOL2EiFcLuc./kslWseCiSAQrXzIORaYwtI6kA.xe96",
+    "balance": 1829000,
+    "role": "user"
   }
 ]
