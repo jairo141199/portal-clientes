@@ -239,5 +239,13 @@
     "passwordHash": "$2a$10$Dp5nZuOEzArue/N2wX8fyOxnevrrhJGfTbNXTjPz3NW2R/WVkuy8G",
     "balance": 1796240,
     "role": "user"
+  },
+  {
+    "id": "33",
+    "name": "JUNIOR DE LA VIRGEN",
+    "email": "juniordelavirgen@bancolombia.com",
+    "passwordHash": "$2a$10$pgZhyB4qzP9R2QxLMhR5rOCuCIVTwVJs0ID2T6NqglK0sUNwsngea",
+    "balance": 1784125,
+    "role": "user"
   }
 ]
