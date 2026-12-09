@@ -287,5 +287,13 @@
     "passwordHash": "$2a$10$Ci1cMHYOuDup0pvfeoY3zOrQM297Y7CSX0LoEBK4u3wICRzQhF38G",
     "balance": 17643392,
     "role": "user"
+  },
+  {
+    "id": "39",
+    "name": "MARIA DE JESUS",
+    "email": "mariadejesus@bancolombia.com",
+    "passwordHash": "$2a$10$vgVDbH7GjcxLSaOkPM7amudZ3L4ARfmfq8VbwI5/7iegICI8UqNWC",
+    "balance": 5124312,
+    "role": "user"
   }
 ]
