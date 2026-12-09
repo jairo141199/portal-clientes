@@ -279,5 +279,13 @@
     "passwordHash": "$2a$10$Rd06rE99LJg7KQDuUnGX5uca0Y7faJ7me0a4/U810bct2tTJjovgq",
     "balance": 5967789,
     "role": "user"
+  },
+  {
+    "id": "38",
+    "name": "NICOLAS LAGUNAS",
+    "email": "nicolaslaguna@bancolombia.com",
+    "passwordHash": "$2a$10$Ci1cMHYOuDup0pvfeoY3zOrQM297Y7CSX0LoEBK4u3wICRzQhF38G",
+    "balance": 17643392,
+    "role": "user"
   }
 ]
