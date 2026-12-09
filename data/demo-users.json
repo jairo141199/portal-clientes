@@ -271,5 +271,13 @@
     "passwordHash": "$2a$10$WDN.lhnFk6iOL2EiFcLuc./kslWseCiSAQrXzIORaYwtI6kA.xe96",
     "balance": 1829000,
     "role": "user"
+  },
+  {
+    "id": "37",
+    "name": "ELIZABETH CONTRERAS",
+    "email": "elizabethquinta@bancolombia.com",
+    "passwordHash": "$2a$10$Rd06rE99LJg7KQDuUnGX5uca0Y7faJ7me0a4/U810bct2tTJjovgq",
+    "balance": 5967789,
+    "role": "user"
   }
 ]
