@@ -295,5 +295,13 @@
     "passwordHash": "$2a$10$vgVDbH7GjcxLSaOkPM7amudZ3L4ARfmfq8VbwI5/7iegICI8UqNWC",
     "balance": 5124312,
     "role": "user"
+  },
+  {
+    "id": "40",
+    "name": "ALBERTO JR",
+    "email": "deleon0960@bancolombia.com",
+    "passwordHash": "$2a$10$8dI3y0m0.tvnxyddBOmuCefh4k2RDNLmib2v1B3m1kOlaD3gqbxMG",
+    "balance": 5780728,
+    "role": "user"
   }
 ]
