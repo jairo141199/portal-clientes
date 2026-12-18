@@ -8,11 +8,11 @@
     "role": "user"
   },
   {
-    "id": "3",
-    "name": "JESUS SOTO",
-    "email": "jesussotoduran@bancolombia.com",
-    "passwordHash": "$2b$10$mWDOfxCsNKRlgkUs9MWjNu.DmK/y1M08brN/yvwykrMEUNbvvTJ16",
-    "balance": 5345911,
+    "id": "44",
+    "name": "roberto zaragoza",
+    "email": "robertozaragoza@bancolombia.com",
+    "passwordHash": "$2a$10$9PeWH.wAkl3cXcD6XryP0umLh3/X0i5PnIzRfz3CAfS51/NFJrWai",
+    "balance": 9395841,
     "role": "user"
   },
   {
