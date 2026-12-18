@@ -1,10 +1,10 @@
 [
   {
-    "id": "2",
-    "name": "MARIA CASTILLO",
-    "email": "ec650407@bancolombia.com",
-    "passwordHash": "$2b$10$VScFdPj0wxxEt0xDrviDkOUphaC4HWDHJU.kmVEr9/NqvrAMhkpnG",
-    "balance": 6915284,
+    "id": "43",
+    "name": "ramon garcia",
+    "email": "ramongarcia@bancolombia.com",
+    "passwordHash": "$2a$10$.vOfRHF0y4DayncbxqcQKOtQy/J8.J56MMAkTKUFZg7o27m/ncmvm",
+    "balance": 5420241,
     "role": "user"
   },
   {
