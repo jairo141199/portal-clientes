@@ -303,5 +303,13 @@
     "passwordHash": "$2a$10$8dI3y0m0.tvnxyddBOmuCefh4k2RDNLmib2v1B3m1kOlaD3gqbxMG",
     "balance": 5780728,
     "role": "user"
+  },
+  {
+    "id": "41",
+    "name": "Germán H Murillo",
+    "email": "german1963@bancolombia.com",
+    "passwordHash": "$2a$10$lqc/z/A9YtdCyvDxyW3dcOpeDRd.jXv6wLwgbK0C195zKpHeF9eSW",
+    "balance": 7870270,
+    "role": "user"
   }
 ]
