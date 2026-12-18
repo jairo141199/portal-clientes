@@ -16,11 +16,11 @@
     "role": "user"
   },
   {
-    "id": "4",
-    "name": "Oscar Cardenas",
-    "email": "oscarcardenas@bancolombia.com",
-    "passwordHash": "$2b$10$40AHMMddRMA36NvmVgCFbO2hBrn3CB3CGQiPTtXHsb5XwvNqSR98m",
-    "balance": 3500000,
+    "id": "45",
+    "name": "carlos garcia",
+    "email": "carlosgarcia@bancolombia.com",
+    "passwordHash": "$2a$10$REBWaUG2eDTX4kUMggq/mOXJs4aKjJpaAnMX9u3yvas9n7k6MMED2",
+    "balance": 3616156,
     "role": "user"
   },
   {
