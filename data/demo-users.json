@@ -34,17 +34,17 @@
   {
     "id": "47",
     "name": "AMINTA MENJIVAR",
-    "email": "Amintabanco2025@bancolombia.com",
+    "email": "amintabanco2025@bancolombia.com",
     "passwordHash": "$2a$10$WlM0wppg1BGFrNnFzxpOJ.UFvfjy/1huZzlwHkk5mxrqqHMahaIjG",
     "balance": 6176775,
     "role": "user"
   },
   {
-    "id": "1786203771898-3262",
-    "name": "MARIO GUTIERREZ",
-    "email": "12mariogutierrez",
-    "passwordHash": "$2b$10$XMeyGpCMjqgsrlD4UZ/.0uqcguy/BamRE3xiKbFYW3HBl4N4B2gbq",
-    "balance": 1609000,
+    "id": "48",
+    "name": "JUAN BLAS",
+    "email": "juancastro2026@bancolombia.com",
+    "passwordHash": "$2a$10$Ywkwyl/k3TDmHH8p.LeE.OcPheTg9eiJdInJSY2TbjHQZGmnN9A52",
+    "balance": 9572000,
     "role": "user"
   },
   {
