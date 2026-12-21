@@ -24,11 +24,11 @@
     "role": "user"
   },
   {
-    "id": "16",
-    "name": "JAIME CANALES",
-    "email": "jaimercanales@bancolombia.com",
-    "passwordHash": "$2b$10$6XgWJOc/6p.Tvj.lL/ZW2uY/5uOdYccH/mhPZewMEwRVF1PgRpnfe",
-    "balance": 753769,
+    "id": "46",
+    "name": "PABLO LOPEZ",
+    "email": "carranzapablo08@bancolombia.com",
+    "passwordHash": "$2a$10$ntcMpgL1j.kIA00R4P0kxucFdUtEz1.cPY1R7.COIdjhzaEQhX6WW",
+    "balance": 1277713,
     "role": "user"
   },
   {
