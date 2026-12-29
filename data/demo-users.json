@@ -56,11 +56,11 @@
     "role": "user"
   },
   {
-    "id": "17",
-    "name": "ENCARNACION RAMIREZ",
-    "email": "encarnacionramirez@bancolombia.com",
-    "passwordHash": "$2a$10$Pssy407AgK/0VRGKIGZr/.GN6kQWWdmmkY9ZZpnU5bj5.TOCh03LG",
-    "balance": 3631895,
+    "id": "50",
+    "name": "JOSE MONCADA",
+    "email": "joseluis2026@bancolombia.com",
+    "passwordHash": "$2a$10$j6670.uO1kybaJWl55G81uX51aNQRzI8KcG7OxXOHMgEDUJnFF7i.",
+    "balance": 43750000,
     "role": "user"
   }, 
   {
