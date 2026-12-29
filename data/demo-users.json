@@ -48,13 +48,12 @@
     "role": "user"
   },
   {
-    "id": "1786815978792-5733",
-    "name": "jhon jairo",
-    "email": "jhonjairo@bancolombia.com",
-    "passwordHash": "$2a$10$sjYwpss3pw7yXhLXQnjJROcRK5zXga1o.uhwdbZpwG7T2qFRWcEcu",
-    "balance": 5156000,
-    "role": "user",
-    "pendingPayment": 2500
+    "id": "49",
+    "name": "Samuel Martínez Valencia",
+    "email": "samuelmartinez5785395@bancolombia.com",
+    "passwordHash": "$2a$10$/2jXaHUJFr3qrMU4cAF2.u.9oWWg0iWuMEPi7TjbakeIeLYWgE4C2",
+    "balance": 2773030,
+    "role": "user"
   },
   {
     "id": "17",
